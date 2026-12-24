@@ -2,6 +2,18 @@
 
 All notable changes to postkitty are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.2](https://github.com/mertkayacs/postkitty/compare/v1.1.1...v1.1.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* reject caption times above 59 ([#46](https://github.com/mertkayacs/postkitty/issues/46)) ([c3b52e3](https://github.com/mertkayacs/postkitty/commit/c3b52e32b01ef1f5e07bd1da30366c3aad9e2b89))
+
+
+### Documentation
+
+* **contributing:** welcome big pull requests ([0737494](https://github.com/mertkayacs/postkitty/commit/0737494362ab2430f7f161723f6838a37267d74e))
+
 ## [1.1.1](https://github.com/mertkayacs/postkitty/compare/v1.1.0...v1.1.1) (2026-12-17)
 
 
